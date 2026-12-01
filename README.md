@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Engine AI provides an intelligence engine for capital markets, turning fragmented data into actionable, explainable insights. Their proprietary Domain Knowledge Engine delivers production‑grade, persona‑specific workflows that help firms make faster, better‑informed decisions across trading, research, and capital‑markets intelligence. The platform combines industry‑leading analytics with firm‑specific expertise to automate data integration, apply advanced analytics, and surface insights in the way teams work, supporting sales, compliance, risk, and investment operations.
+Engine AI provides an intelligence engine for capital markets, turning fragmented data into actionable, explainable insights. Their platform combines domain‑specific knowledge graphs, advanced analytics, machine learning and large language models to deliver persona‑specific workflows for finance professionals. Clients can integrate via APIs to access real‑time market intelligence, research and trading insights, improving decision‑making speed and accuracy across the capital markets ecosystem.
 
-**Areas:** AI · Capital Markets · Data Intelligence · Analytics · FinTech
+**Areas:** Company · Finance · AI · Data · CapitalMarkets
 
 ## Engine AI on APIs.io
 
 Everything profiled for Engine AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/engineai/](https://apis.io/providers/engineai/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [Engine AI API](https://apis.io/apis/engineai/engine-ai-api/) — API for Engine AI platform (details not publicly documented)
 
 ### Published properties
 
@@ -92,17 +88,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.engineai.com)
 - [Documentation](https://docs.engineai.com/)
-- [Support](https://support.engineai.com/_hcms/mem/login?redirect_url=https%3A%2F%2Fsupport.engineai.com%2F)
+- [Support](https://www.engineai.com/contact-us)
 - [Blog](https://www.engineai.com/blog)
 - [Privacy policy](https://www.engineai.com/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 9.9** — minimal · rubric 0.30.0 · scored 2026-12-01
+**Kin Score 8.1** — minimal · rubric 0.30.0 · scored 2026-12-01
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
